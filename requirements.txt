@@ -1,0 +1,10 @@
+fastapi[standard]
+pydantic
+sqlmodel
+passlib[bcrypt]
+python-jose[cryptography]
+pyjwt
+pwdlib
+pwdlib[argon2]
+python-dotenv
+#pip freeze > requirements.txt
