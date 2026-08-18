@@ -1,4 +1,4 @@
-# FastAPI Backend - Content Management System
+# Content Management System
 
 A modern, secure, and scalable FastAPI backend application designed for managing users and content posts with JWT authentication, role-based access control, and comprehensive CRUD operations.
 
